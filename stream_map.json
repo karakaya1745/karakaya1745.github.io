@@ -1,5 +1,5 @@
 {
-  "_revision": 224,
+  "_revision": 225,
   "duyuru": [
     "https://karakaya1745.github.io/guncelleme_duyuru.m3u8"
   ],
@@ -485,7 +485,8 @@
   ],
   "cnnturk": [
     "http://85.117.61.84/cnnturk/index.m3u8",
-    "https://tulixcdn.com/dvrfl05/gin-cnn-turk/tracks-v1a1/mono.m3u8"
+    "https://tulixcdn.com/dvrfl05/gin-cnn-turk/tracks-v1a1/mono.m3u8",
+    "http://45.88.139.156/yt1/cnn.m3u8"
   ],
   "cnnturkradyo": [
     "https://moondigitaledge2.radyotvonline.net/cnnturk/playlist.m3u8"
@@ -926,6 +927,7 @@
   ],
   "haberglobal": [
     "https://tv.ensonhaber.com/haberglobal/haberglobal.m3u8",
+    "http://45.88.139.156/yt1/hg.m3u8",
     "https://ensonhaber-live.ercdn.net/haberglobal/haberglobal.m3u8",
     "https://tv.ensonhaber.com/haberglobal/haberglobal_720p.m3u8",
     "http://ensonhaber-live.ercdn.net/haberglobal/haberglobal_720p.m3u8"
@@ -935,6 +937,7 @@
   ],
   "haberturk": [
     "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/haberturktv/haberturktv.m3u8",
+    "http://45.88.139.156/yt1/ht.m3u8",
     "https://ensonhaber-live.ercdn.net/haberturk/haberturk.m3u8",
     "https://tv.ensonhaber.com/haberturk/haberturk.m3u8",
     "https://ciner.daioncdn.net/haberturktv/haberturktv.m3u8?app=c98ab0b0-50cc-495b-bb37-778e91f5ff5b",
@@ -1472,7 +1475,8 @@
     "https://radyo1.radyo-dinle.tc/8108/stream?/;stream.mp3"
   ],
   "liderhaber": [
-    "http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1.m3u8"
+    "http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1.m3u8",
+    "http://176.65.153.35:6002/play/a01j/index.m3u8"
   ],
   "lifetv": [
     "https://live.artidijitalmedya.com/artidijital_lifetv/lifetv/playlist.m3u8",
@@ -1695,6 +1699,7 @@
   ],
   "ntv": [
     "https://dogus.daioncdn.net/ntv/ntv_1080p.m3u8",
+    "http://45.88.139.156/yt1/ntv.m3u8",
     "https://dogus.daioncdn.net/ntv/ntv_720p.m3u8",
     "https://dogus.daioncdn.net/ntv/ntv.m3u8?ce=3",
     "https://dogus.daioncdn.net/ntv/ntv.m3u8?app=ntv_web",
@@ -2926,6 +2931,7 @@
   ],
   "sozcutv": [
     "https://raw.githubusercontent.com/pinkisso/mored/refs/heads/main/res/ytbe/szcytbe.m3u8",
+    "http://45.88.139.156/yt1/szctv.m3u8",
     "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:5D:91:44&stream=540949&extension=ts&play_token=JOFxL2wUlR",
     "https://tulixcdn.com/trn09/gin-sozcutv/index.m3u8"
   ],
@@ -3270,6 +3276,7 @@
   ],
   "tv100": [
     "https://ensonhaber-live.ercdn.net/tv100/tv100.m3u8",
+    "http://45.88.139.156/yt1/tv100.m3u8",
     "https://tv.ensonhaber.com/tv100/tv100.m3u8",
     "https://tv.ensonhaber.com/tv100/tv100_1080p.m3u8",
     "http://ensonhaber-live.ercdn.net/tv100/tv100_720p.m3u8"
@@ -3339,7 +3346,8 @@
     "http://canli.tvden.com.tr/hls/live.m3u8"
   ],
   "tvnet": [
-    "https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8"
+    "https://tvnet-live.lg.mncdn.com/tvnet-live/tvnet/playlist.m3u8",
+    "http://45.88.139.156/yt1/tvnet.m3u8"
   ],
   "tytturk": [
     "https://tytturk-live.ercdn.net/tytturk/tytturk_1080p.m3u8",
