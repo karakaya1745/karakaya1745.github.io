@@ -40,6 +40,7 @@
  *        almanya/sources/onay-2026-11-23.csv (23 Kasım; Finest TV, MeieTV, Hitradio Ohr edge67)
  *        almanya/sources/onay-2026-11-24.csv (24 Kasım; 13 yedek, Radio 21 TV çıkar)
  *        almanya/sources/onay-2026-11-25.csv (25 Kasım; Radioaktiv çıkar, Franken yedeği)
+ *        almanya/sources/onay-2026-11-29.csv (28 Kasım tarama; 22 kanalın linkleri durur)
  * Ölü (failed) ve denenmemiş (untested) linkler yayınlanmaz.
  * geo-blocked (403) ve "sadece Almanya" linkler kalır; geo_de_only ile işaretlenir.
  * Katalogda olan URL yeniden eklenmez. Yeni link uydurulmaz.
@@ -75,6 +76,7 @@ import { applyNovember18 } from "./apply-2026-11-18.mjs";
 import { applyNovember23 } from "./apply-2026-11-23.mjs";
 import { applyNovember24 } from "./apply-2026-11-24.mjs";
 import { applyNovember25 } from "./apply-2026-11-25.mjs";
+import { applyNovember29 } from "./apply-2026-11-29.mjs";
 
 const DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const SOURCES = path.join(DIR, "sources");
@@ -875,6 +877,7 @@ function loadCatalog() {
   const onay1123 = applyNovember23(channels);
   const onay1124 = applyNovember24(channels);
   const onay1125 = applyNovember25(channels);
+  const onay1129 = applyNovember29(channels);
   const grouped = orderCatalog(channels);
   const previous = readJsonIfExists(path.join(DIR, "channels.json"));
   assignIds(grouped, previous?.channels);
@@ -919,6 +922,7 @@ function loadCatalog() {
     onay1123,
     onay1124,
     onay1125,
+    onay1129,
   };
 }
 
@@ -1246,6 +1250,12 @@ function main() {
   if (onay1125.removedChannelNames?.length) {
     console.log(`[almanya] çıkarılan kanal: ${onay1125.removedChannelNames.join(", ")}`);
   }
+  const onay1129 = catalog.onay1129 || {};
+  console.log(
+    `[almanya] onay-2026-11-29: +${onay1129.addedLinks || 0} link, ` +
+      `-${onay1129.removedChannels || 0} kanal, ` +
+      `-${onay1129.removedLinks || 0} link, korunan ${onay1129.keptLinks || 0}`,
+  );
   console.log(`[almanya] sha256=${hash}`);
   if (catalog.dropped.length) {
     console.log(`[almanya] canlı linki kalmadığı için çıkarılanlar: ${catalog.dropped.join(", ")}`);
