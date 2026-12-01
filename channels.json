@@ -357,7 +357,7 @@
     "name": "beIN Sports Haber",
     "url": "https://beinsports.com.tr/canli-yayin",
     "category": "Spor",
-    "streamUrl": "https://tulixcdn.com/dvrfl05/gin-beinsportshaber/tracks-v1a1/mono.m3u8"
+    "streamUrl": "http://45.88.139.156/yt1/bh.m3u8"
   },
   {
     "name": "TRT Belgesel",
@@ -6686,12 +6686,6 @@
     "url": "https://cdn-ktvtv.yayin.com.tr/ktvtv/ktvtv/playlist.m3u8",
     "category": "Ulusal",
     "streamUrl": "https://cdn-ktvtv.yayin.com.tr/ktvtv/ktvtv/playlist.m3u8"
-  },
-  {
-    "name": "teve2",
-    "url": "https://www.teve2.com.tr/",
-    "category": "Ulusal",
-    "streamUrl": "https://teve2vod.duhnet.tv/S12/HLS_VOD/382843_2e5b/index.m3u8"
   },
   {
     "name": "Ezo TV",

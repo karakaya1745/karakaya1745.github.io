@@ -1,5 +1,5 @@
 {
-  "_revision": 225,
+  "_revision": 226,
   "duyuru": [
     "https://karakaya1745.github.io/guncelleme_duyuru.m3u8"
   ],
@@ -32,6 +32,7 @@
     "https://sslyayin.netyayin.net/8162/stream/;stream.mp3"
   ],
   "beinsportshaber": [
+    "http://45.88.139.156/yt1/bh.m3u8",
     "https://tulixcdn.com/dvrfl05/gin-beinsportshaber/tracks-v1a1/mono.m3u8"
   ],
   "a2": [
@@ -123,6 +124,7 @@
   ],
   "ahaber": [
     "https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8",
+    "http://45.88.139.156/yt1/ah.m3u8",
     "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8",
     "https://trkvz-live.ercdn.net/ahaberhd/ahaberhd_720p.m3u8?st=MF9nTSgaRG_wrDZRlprfmA&e=1743447639",
     "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber_720p.m3u8",
@@ -252,6 +254,7 @@
   ],
   "aspor": [
     "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_720p.m3u8",
+    "https://trkvz-live.ercdn.net/asporhd/asporhd.m3u8",
     "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8",
     "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_1080p.m3u8",
     "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor_360p.m3u8",
@@ -1476,6 +1479,7 @@
   ],
   "liderhaber": [
     "http://nrttn172.kesintisizyayin.com:29010/lidertv/lidertv/sec-f5-v1-a1.m3u8",
+    "http://45.88.139.156/yt1/lider.m3u8",
     "http://176.65.153.35:6002/play/a01j/index.m3u8"
   ],
   "lifetv": [
@@ -2978,6 +2982,8 @@
   ],
   "t24": [
     "https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8",
+    "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8",
+    "http://45.88.139.156/yt1/24tv.m3u8",
     "https://turkmedya-live.ercdn.net/tv24/tv24.m3u8",
     "https://tv.ensonhaber.com/tv24/tv24.m3u8",
     "https://turkmedya-live.ercdn.net/tv24/tv24_1080p.m3u8",
@@ -3033,6 +3039,7 @@
   ],
   "tgrthaber": [
     "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber_1080p.m3u8",
+    "http://45.88.139.156/yt1/tgrt.m3u8",
     "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber_720p.m3u8",
     "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8",
     "https://canli.tgrthaber.com/tgrt.m3u8",
@@ -3412,6 +3419,7 @@
   ],
   "vavtv": [
     "https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist/1.m3u8",
+    "http://45.88.139.156/yt1/vav.m3u8",
     "https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/kltr-sanat-tv/playlist.m3u8"
   ],
   "vengradyo": [
@@ -3706,9 +3714,6 @@
     "https://demiroren.daioncdn.net/teve2/teve2_720p.m3u8?app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd",
     "https://demiroren.daioncdn.net/teve2/teve2_1080p.m3u8?app=6aab838a-437e-4a1b-bbd0-e30f79cdbbbd",
     "https://teve2.duhnet.tv/S2/HLS_LIVE/teve2np/playlist.m3u8"
-  ],
-  "teve2": [
-    "https://teve2vod.duhnet.tv/S12/HLS_VOD/382843_2e5b/index.m3u8"
   ],
   "dosttvmuzik": [
     "https://yayin.santraltr.com/hls/dost.m3u8"
