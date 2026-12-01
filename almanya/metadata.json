@@ -1,10 +1,10 @@
 {
-  "revision": 30,
-  "updatedAt": "2026-11-25T07:50:39.850Z",
+  "revision": 31,
+  "updatedAt": "2026-11-28T21:34:41.401Z",
   "channelCount": 330,
   "files": {
     "channels.json": {
-      "sha256": "4bb8feb5cab0f049c71f47d3f578530c6ada9b3c6a60cdf9f89f3005abcbe33d"
+      "sha256": "1851618767dd1f41a11c48a13855210c4a86b51b134a40a61dc3b52ccd36356b"
     }
   }
 }
