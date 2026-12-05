@@ -1,5 +1,5 @@
 {
-  "_revision": 226,
+  "_revision": 227,
   "duyuru": [
     "https://karakaya1745.github.io/guncelleme_duyuru.m3u8"
   ],
@@ -19,11 +19,7 @@
     "https://radyo24.radyotvonline.net/radyo24?/;stream.mp3"
   ],
   "360tv": [
-    "https://turkmedya-live.ercdn.net/tv360/tv360_1080p.m3u8",
-    "https://turkmedya-live.ercdn.net/tv360/tv360_720p.m3u8",
-    "https://turkmedya-live.ercdn.net/tv360/tv360.m3u8",
-    "https://tv.ensonhaber.com/tv360/tv360.m3u8",
-    "https://turkmedya-live.ercdn.net/tv360/tv360_360p.m3u8"
+    "https://360tv-live.lg.mncdn.com/tv360_turkmedya/live.m3u8"
   ],
   "4utv": [
     "https://hls.4utv.live/hls/stream.m3u8"
@@ -1413,9 +1409,7 @@
     "https://sslyayin.netyayin.net/kozanfm/stream"
   ],
   "kozatv": [
-    "http://176.65.153.35:6003/play/a019/index.m3u8",
-    "http://176.65.153.40:6004/play/a01i/index.m3u8",
-    "http://176.65.153.35:6004/play/a019/index.m3u8"
+    "http://176.65.153.40:6004/play/a01i/index.m3u8"
   ],
   "kpop": [
     "https://playerservices.streamtheworld.com/api/livestream-redirect/KPOP128AAC.aac?/;stream.mp3",
