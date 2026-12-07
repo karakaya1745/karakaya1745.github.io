@@ -141,7 +141,7 @@
     "name": "T24",
     "url": "https://t24.com.tr/video/canli-yayin",
     "category": "Haber",
-    "streamUrl": "https://turkmedya-live.ercdn.net/tv24/tv24_720p.m3u8"
+    "streamUrl": "https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8"
   },
   {
     "name": "TH Türkhaber",
@@ -322,12 +322,6 @@
     "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/ht-spor/ht-spor.m3u8",
     "category": "Spor",
     "streamUrl": "https://ciner.daioncdn.net/ht-spor/ht-spor.m3u8?app=web&ce=3"
-  },
-  {
-    "name": "TJK TV",
-    "url": "http://tjktv.ercdn.net/tjktv.m3u8",
-    "category": "Spor",
-    "streamUrl": "https://tjktv-live.tjk.org/tjktv_1080p.m3u8"
   },
   {
     "name": "TRT Spor Yildiz",
@@ -1047,7 +1041,7 @@
     "name": "TV4",
     "url": "https://turkmedya-live.ercdn.net/tv4/tv4.m3u8",
     "category": "Ulusal",
-    "streamUrl": "https://turkmedya-live.ercdn.net/tv4/tv4_1080p.m3u8"
+    "streamUrl": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live.m3u8"
   },
   {
     "name": "Bloomberg HT",
