@@ -327,7 +327,7 @@
     "name": "TRT Spor Yildiz",
     "url": "https://www.trtizle.com/canli/tv/trt-spor-yildiz",
     "category": "Spor",
-    "streamUrl": "https://tv-trtspor2.medya.trt.com.tr/master_1080p.m3u8"
+    "streamUrl": "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web"
   },
   {
     "name": "FB TV",
@@ -519,7 +519,7 @@
     "name": "KN Music TV",
     "url": "",
     "category": "Muzik",
-    "streamUrl": "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8"
+    "streamUrl": "https://knmusictv.ozelip.com:3573/hybrid/play.m3u8"
   },
   {
     "name": "Number 1 Ask",
@@ -729,7 +729,7 @@
     "name": "Türkmeneli TV",
     "url": "https://www.turkmenelitv.com/",
     "category": "Ulusal",
-    "streamUrl": "https://turkmeneli-live.b-cdn.net/hls/main2/playlist.m3u8"
+    "streamUrl": "https://stream-135962.castr.net/5ff366a512987e2c0a3dabfe/live_c0fe2ca0d9bf11f18685530ed38e3843/index.m3u8"
   },
   {
     "name": "Kon TV",
@@ -849,7 +849,7 @@
     "name": "Kanal 3",
     "url": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
     "category": "Ulusal",
-    "streamUrl": "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8"
+    "streamUrl": "https://canli.yayinsistemi.com/platform-70c50f9dd3d187b80d2204122c9cafb39c7b5e4d4ba7177f/index.m3u8"
   },
   {
     "name": "Kanal 32",

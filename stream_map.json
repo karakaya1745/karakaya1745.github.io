@@ -1,5 +1,5 @@
 {
-  "_revision": 228,
+  "_revision": 229,
   "duyuru": [
     "https://karakaya1745.github.io/guncelleme_duyuru.m3u8"
   ],
@@ -1155,13 +1155,7 @@
     "https://live.artidijitalmedya.com/artidijital_kanal26/kanal26/chunks.m3u8"
   ],
   "kanal3": [
-    "https://live.artidijitalmedya.com/artidijital_kanal3/kanal3/playlist.m3u8",
-    "http://live.artidijitalmedya.com/artidijital_kanal3/kanal3/chunks.m3u8",
-    "https://edge.taksimbilisim.com/kanal3/bant1/chunks.m3u8",
-    "https://edge.taksimbilisim.com/kanal3/bant1/playlist.m3u8",
-    "https://edge1.taksimbilisim.com/kanal3/bant1/chunks.m3u8",
-    "https://edge1.taksimbilisim.com/kanal3/bant1/playlist.m3u8",
-    "https://edge2.taksimbilisim.com/kanal3/bant1/chunks.m3u8"
+    "https://canli.yayinsistemi.com/platform-70c50f9dd3d187b80d2204122c9cafb39c7b5e4d4ba7177f/index.m3u8"
   ],
   "kanal32": [
     "https://edge2.taksimbilisim.com/kanal32/bant1/chunks.m3u8",
@@ -3183,11 +3177,9 @@
     "https://tulixcdn.com/dvrfl05/gin-trtspor/tracks-v1a1/mono.m3u8"
   ],
   "trtsporyildiz": [
-    "https://tv-trtspor2.medya.trt.com.tr/master_1080p.m3u8",
     "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web",
     "https://tv-trtspor2.medya.trt.com.tr/master_720.m3u8",
     "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor",
-    "https://tv-trtspor2.medya.trt.com.tr/master_1440p.m3u8",
     "https://tv-trtspor2.medya.trt.com.tr/master.m3u8",
     "https://trt.daioncdn.net/trtspor-yildiz/master.m3u8?app=web&platform=trtspor&ppid=e67f6aa79d604002f37ace34d2ca101c",
     "https://tv-trtspor2-esdai.medya.trt.com.tr/master.m3u8",
@@ -3241,6 +3233,7 @@
     "https://edge1.taksimbilisim.com/turkhaber/bant1/playlist.m3u8"
   ],
   "turkmenelitv": [
+    "https://stream-135962.castr.net/5ff366a512987e2c0a3dabfe/live_c0fe2ca0d9bf11f18685530ed38e3843/index.m3u8",
     "https://turkmeneli-live.b-cdn.net/hls/main2/playlist.m3u8"
   ],
   "turkuradyo": [
@@ -3529,6 +3522,7 @@
     "https://live.artidijitalmedya.com/artidijital_tv3/tv3/chunks.m3u8"
   ],
   "knmusictv": [
+    "https://knmusictv.ozelip.com:3573/hybrid/play.m3u8",
     "https://cdn4.yayin.com.tr/kntv/tracks-v1a1/mono.m3u8"
   ],
   "syriatv": [
