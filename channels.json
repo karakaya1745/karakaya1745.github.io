@@ -183,7 +183,7 @@
     "name": "TGRT Haber",
     "url": "https://www.tgrthaber.com.tr/canli-yayin",
     "category": "Haber",
-    "streamUrl": "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber_1080p.m3u8"
+    "streamUrl": "https://canli.tgrthaber.com/tgrt.m3u8"
   },
   {
     "name": "Lider Haber",
@@ -223,9 +223,9 @@
   },
   {
     "name": "Alanya Posta",
-    "url": "https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8",
+    "url": "https://cdn-postatv.yayin.com.tr/postatv/postatv/playlist.m3u8",
     "category": "Haber",
-    "streamUrl": "https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8"
+    "streamUrl": "https://cdn-postatv.yayin.com.tr/postatv/postatv/playlist.m3u8"
   },
   {
     "name": "Bursa AS TV",
@@ -382,6 +382,12 @@
     "url": "https://mn-nl.mncdn.com/gzttv/gzttv/playlist.m3u8",
     "category": "Belgesel",
     "streamUrl": "https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8"
+  },
+  {
+    "name": "Pati TV",
+    "url": "https://patitv.com.tr/",
+    "category": "Belgesel",
+    "streamUrl": "https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8"
   },
   {
     "name": "Hunat TV",
@@ -660,6 +666,12 @@
     "streamUrl": "https://yayin3.haber100.com/kudustvapp/kudustv/playlist.m3u8"
   },
   {
+    "name": "On4 TV",
+    "url": "https://on4.com.tr/canli-yayin",
+    "category": "Dini",
+    "streamUrl": "https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8"
+  },
+  {
     "name": "Kay TV",
     "url": "https://live.artidijitalmedya.com/artidijital_kaytv/kaytv1/playlist.m3u8",
     "category": "Ulusal",
@@ -795,7 +807,7 @@
     "name": "Gurbet24 TV",
     "url": "https://vavo.sayezec.workers.dev/ID=55116964941a7acb8360",
     "category": "Ulusal",
-    "streamUrl": "https://cdn1-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8"
+    "streamUrl": "https://cdn-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8"
   },
   {
     "name": "Cay TV",
@@ -969,7 +981,7 @@
     "name": "Kanal 19",
     "url": "https://live.euromediacenter.com/kanal19/index.m3u8",
     "category": "Ulusal",
-    "streamUrl": "https://live.euromediacenter.com/kanal19/tracks-v1a1/mono.m3u8"
+    "streamUrl": "https://live.euromediacenter.com/kanal19/index.m3u8"
   },
   {
     "name": "Kanal Avrupa",
@@ -1092,6 +1104,12 @@
     "streamUrl": "https://edge.taksimbilisim.com/ftvturk/bant1/playlist.m3u8"
   },
   {
+    "name": "Agro TV",
+    "url": "https://www.agrotv.com.tr/",
+    "category": "Yasam",
+    "streamUrl": "https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8"
+  },
+  {
     "name": "ATV Alanya",
     "url": "https://cdn-alanyatv.yayin.com.tr/alanyatv/alanyatv/playlist.m3u8",
     "category": "Ulusal",
@@ -1113,7 +1131,7 @@
     "name": "Kanal 34",
     "url": "https://vavo.sayezec.workers.dev/ID=18693393220cb8b1cc1d42",
     "category": "Ulusal",
-    "streamUrl": "https://live.euromediacenter.com/kanal34/tracks-v1a1/mono.m3u8"
+    "streamUrl": "https://live.euromediacenter.com/kanal34/index.m3u8"
   },
   {
     "name": "Isvicre TV",

@@ -1,5 +1,5 @@
 {
-  "_revision": 229,
+  "_revision": 230,
   "duyuru": [
     "https://karakaya1745.github.io/guncelleme_duyuru.m3u8"
   ],
@@ -118,6 +118,9 @@
   "afyonradyotek": [
     "https://radyo.yayindakiler.com:8004/stream?/;stream.mp3"
   ],
+  "agrotv": [
+    "https://agro.fatihdemirsoy.com:8181/memfs/master.m3u8"
+  ],
   "ahaber": [
     "https://trkvz-live.ercdn.net/ahaberhd/ahaberhd.m3u8",
     "http://45.88.139.156/yt1/ah.m3u8",
@@ -166,9 +169,9 @@
     "https://listen3.myradio24.com/95703?/;stream.mp3"
   ],
   "alanyaposta": [
+    "https://cdn-postatv.yayin.com.tr/postatv/postatv/playlist.m3u8",
     "https://api-tv3.yayin.com.tr/postatv/postatv/playlist.m3u8",
-    "https://win1.yayin.com.tr/postatv/postatv/playlist.m3u8",
-    "https://cdn-postatv.yayin.com.tr/postatv/postatv/playlist.m3u8"
+    "https://win1.yayin.com.tr/postatv/postatv/playlist.m3u8"
   ],
   "aleffm": [
     "https://netyayin.jsproduksiyon.com:9010/alef"
@@ -909,8 +912,9 @@
     "https://ssl120.radyotelekom.com.tr/8130/;"
   ],
   "gurbet24tv": [
-    "https://cdn1-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8",
-    "http://cdn-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8"
+    "https://cdn-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8",
+    "http://cdn-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8",
+    "https://cdn1-gurbet24.yayin.com.tr/gurbet24/gurbet24/playlist.m3u8"
   ],
   "gurbetcifm": [
     "https://live.radyositesihazir.com/8062/stream?/;stream.mp3"
@@ -1137,8 +1141,8 @@
     "http://live.artidijitalmedya.com/artidijital_kanal15/kanal15/chunks.m3u8"
   ],
   "kanal19": [
-    "https://live.euromediacenter.com/kanal19/tracks-v1a1/mono.m3u8",
     "https://live.euromediacenter.com/kanal19/index.m3u8",
+    "https://live.euromediacenter.com/kanal19/tracks-v1a1/mono.m3u8",
     "https://live.euromediacenter.com/kanal19/tracks-v1a1/playlist.m3u8"
   ],
   "kanal23": [
@@ -1166,9 +1170,9 @@
     "https://edge2.taksimbilisim.com/kanal32/bant1/playlist.m3u8"
   ],
   "kanal34": [
+    "https://live.euromediacenter.com/kanal34/index.m3u8",
     "https://live.euromediacenter.com/kanal34/tracks-v1a1/mono.m3u8",
-    "https://live.euromediacenter.com/kanal34/tracks-v1a1/playlist.m3u8",
-    "https://live.euromediacenter.com/kanal34/index.m3u8"
+    "https://live.euromediacenter.com/kanal34/tracks-v1a1/playlist.m3u8"
   ],
   "kanal53": [
     "https://kanal53.ozelip.com:3448/hybrid/play.m3u8"
@@ -1795,6 +1799,9 @@
   "omuradyo": [
     "https://omuradyo.ozelip.com/8042/stream?/;stream.mp3"
   ],
+  "on4tv": [
+    "https://live.artidijitalmedya.com/artidijital_on4tv/on4tv/playlist.m3u8"
+  ],
   "ordubbtv": [
     "https://cdn1-ordubeltv.yayin.com.tr/ordubeltv/ordubeltv/playlist.m3u8"
   ],
@@ -1845,6 +1852,9 @@
   ],
   "parkfm": [
     "https://stream.netradyom.com/listen/parkfm/radio.mp3/;stream.mp3"
+  ],
+  "patitv": [
+    "https://patitv.radyotelekomtv.com:3958/live/patitvlive.m3u8"
   ],
   "persianaturkiye": [
     "https://turkhls.persiana.live/hls/stream.m3u8",
@@ -3017,11 +3027,11 @@
     "https://icecasttgrt.ihlasdigitalassets.com/tgrtfm?/;stream.mp3"
   ],
   "tgrthaber": [
+    "https://canli.tgrthaber.com/tgrt.m3u8",
     "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber_1080p.m3u8",
     "http://45.88.139.156/yt1/tgrt.m3u8",
     "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber_720p.m3u8",
     "https://tgrthaber-live.daioncdn.net/tgrthaber/tgrthaber.m3u8",
-    "https://canli.tgrthaber.com/tgrt.m3u8",
     "https://tulixcdn.com/dvrfl05/gin-tgrthaber/tracks-v1a1/mono.m3u8"
   ],
   "therockradio": [
