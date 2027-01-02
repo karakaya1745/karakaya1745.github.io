@@ -1,13 +1,13 @@
 {
-  "revision": 230,
-  "updatedAt": "2027-01-02T10:29:17.073Z",
+  "revision": 231,
+  "updatedAt": "2027-01-02T10:55:19.543Z",
   "channelCount": 1000,
   "files": {
     "channels.json": {
-      "sha256": "6cac36fbfb09851d2c081363ea6e414392d4fd3218cc74021a18ed147a461350"
+      "sha256": "ecefd6c07f51108c1df77b0700518566d795c8978268ee3228fdc379d471f020"
     },
     "stream_map.json": {
-      "sha256": "15c1c6c008534892ad83bac1bbe0f296067d831086d613a6d4fea2697a3c873a"
+      "sha256": "41bcab8d8c0153a41c540fa050e00b7747e442629fe138f4faf430261661ac11"
     }
   }
 }

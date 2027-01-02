@@ -289,13 +289,13 @@
   },
   {
     "name": "TeleNews",
-    "url": "",
+    "url": "https://cdn4.yayin.com.tr/telenews/video.m3u8",
     "category": "Haber",
     "streamUrl": "https://cdn4.yayin.com.tr/telenews/video.m3u8"
   },
   {
     "name": "Syria TV",
-    "url": "",
+    "url": "https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8",
     "category": "Haber",
     "streamUrl": "https://live.kwikmotion.com/syriatvlive/syriatv.smil/playlist_dvr.m3u8"
   },
@@ -427,19 +427,19 @@
   },
   {
     "name": "Spacetoon Turkey",
-    "url": "",
+    "url": "https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8",
     "category": "Cocuk",
     "streamUrl": "https://live-tr-next.spacetoongo.com/ST_TR_NEXT/hls/h7qefeiwfbjn1.m3u8"
   },
   {
     "name": "Baby TV",
-    "url": "",
+    "url": "https://saran-live.ercdn.net/babytv/index.m3u8",
     "category": "Cocuk",
     "streamUrl": "https://saran-live.ercdn.net/babytv/index.m3u8"
   },
   {
     "name": "Disney Jr.",
-    "url": "",
+    "url": "https://saran-live.ercdn.net/disneyjunior/index.m3u8",
     "category": "Cocuk",
     "streamUrl": "https://saran-live.ercdn.net/disneyjunior/index.m3u8"
   },
@@ -519,35 +519,35 @@
     "name": "Afro Türk",
     "category": "Muzik",
     "streamUrl": "https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8",
-    "url": ""
+    "url": "https://edge.taksimbilisim.com/naturaltv/bant1/playlist.m3u8"
   },
   {
     "name": "KN Music TV",
-    "url": "",
+    "url": "https://knmusictv.ozelip.com:3573/hybrid/play.m3u8",
     "category": "Muzik",
     "streamUrl": "https://knmusictv.ozelip.com:3573/hybrid/play.m3u8"
   },
   {
     "name": "Number 1 Ask",
-    "url": "",
+    "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8",
     "category": "Muzik",
     "streamUrl": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/u_stream_5c9e18f9cea15_1/playlist.m3u8"
   },
   {
     "name": "Number 1 TV",
-    "url": "",
+    "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8",
     "category": "Muzik",
     "streamUrl": "https://b01c02nl.mediatriple.net/videoonlylive/mtkgeuihrlfwlive/broadcast_5c9e17cd59e8b.smil/playlist.m3u8"
   },
   {
     "name": "DREAM TV",
-    "url": "",
+    "url": "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8",
     "category": "Muzik",
     "streamUrl": "https://live.duhnet.tv/S2/HLS_LIVE/dreamturknp/playlist.m3u8"
   },
   {
     "name": "Damar Türk",
-    "url": "",
+    "url": "https://yayin.santraltr.com/hls/damar.m3u8",
     "category": "Muzik",
     "streamUrl": "https://yayin.santraltr.com/hls/damar.m3u8"
   },
@@ -637,25 +637,25 @@
   },
   {
     "name": "Mekke TV Canli",
-    "url": "",
+    "url": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8",
     "category": "Dini",
     "streamUrl": "https://live.kwikmotion.com/sbrksaquranradiolive/srpksaquranradio/playlist.m3u8"
   },
   {
     "name": "Medine TV",
-    "url": "",
+    "url": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:5D:91:44&stream=801067&extension=ts&play_token=1955JCRmy8",
     "category": "Dini",
     "streamUrl": "http://line.tivi-one.net:80/play/live.php?mac=00:1A:79:5D:91:44&stream=801067&extension=ts&play_token=1955JCRmy8"
   },
   {
     "name": "Mukabele TV",
-    "url": "",
+    "url": "https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist.m3u8",
     "category": "Dini",
     "streamUrl": "https://playlist.fasttvcdn.com/pl/rfrk9821hdy9dayo8wfyha/mukabele-tv/playlist.m3u8"
   },
   {
     "name": "GONCA TV",
-    "url": "",
+    "url": "https://edge.taksimbilisim.com/goncatv/bant1/playlist.m3u8",
     "category": "Dini",
     "streamUrl": "https://edge.taksimbilisim.com/goncatv/bant1/playlist.m3u8"
   },
@@ -769,7 +769,7 @@
   },
   {
     "name": "Tabii TV",
-    "url": "",
+    "url": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8",
     "category": "Kamu",
     "streamUrl": "https://ceokzokgtd.erbvr.com/tabiitv/tabiitv_1080p.m3u8"
   },
@@ -6533,31 +6533,31 @@
   },
   {
     "name": "Luys TV",
-    "url": "",
+    "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8",
     "category": "Kultur",
     "streamUrl": "https://b01c02nl.mediatriple.net/videoonlylive/mtpayqrfkgirxelive/broadcast_5e91c5ac96898.smil/playlist.m3u8"
   },
   {
     "name": "Metropol TV",
-    "url": "",
+    "url": "https://edge.taksimbilisim.com/metropoltv/bant1/playlist.m3u8",
     "category": "Kultur",
     "streamUrl": "https://edge.taksimbilisim.com/metropoltv/bant1/playlist.m3u8"
   },
   {
     "name": "MC TV",
-    "url": "",
+    "url": "https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&type=live&service=wowza&protocol=https&output=playlist.m3u8",
     "category": "Diger",
     "streamUrl": "https://rrr.sz.xlcdn.com/?account=mceutv&file=mc2&type=live&service=wowza&protocol=https&output=playlist.m3u8"
   },
   {
     "name": "tvB",
-    "url": "",
+    "url": "https://ip44.radyotelekomtv.com:3958/hybrid/play.m3u8",
     "category": "Ulusal",
     "streamUrl": "https://ip44.radyotelekomtv.com:3958/hybrid/play.m3u8"
   },
   {
     "name": "Bi Kanal",
-    "url": "",
+    "url": "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8",
     "category": "Ulusal",
     "streamUrl": "https://bikanal-live.ercdn.net/bikanal/bikanal.m3u8"
   },
@@ -6593,7 +6593,7 @@
   },
   {
     "name": "Kibris Kanal T",
-    "url": "",
+    "url": "https://edge.kuzeykibrissmart.tv/kanalt/bant1/playlist.m3u8",
     "category": "Ulusal",
     "streamUrl": "https://edge.kuzeykibrissmart.tv/kanalt/bant1/playlist.m3u8"
   },
@@ -6605,25 +6605,25 @@
   },
   {
     "name": "TV 3",
-    "url": "",
+    "url": "https://live.artidijitalmedya.com/artidijital_tv3/tv3/playlist.m3u8",
     "category": "Ulusal",
     "streamUrl": "https://live.artidijitalmedya.com/artidijital_tv3/tv3/playlist.m3u8"
   },
   {
     "name": "Rize Turk",
-    "url": "",
+    "url": "https://yayin.rizeturk.com:3777/hybrid/play.m3u8",
     "category": "Ulusal",
     "streamUrl": "https://yayin.rizeturk.com:3777/hybrid/play.m3u8"
   },
   {
     "name": "SDM Sinema",
-    "url": "",
+    "url": "https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8",
     "category": "Ulusal",
     "streamUrl": "https://host.onlineradyotv.net:8081/sdmtv/tracks-v1a1/mono.m3u8"
   },
   {
     "name": "Cine1",
-    "url": "",
+    "url": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8",
     "category": "Ulusal",
     "streamUrl": "https://canliyayin.cine1.com.tr/memfs/cbaef080-a742-4644-9e9e-2b9f6a5103c3.m3u8"
   },
